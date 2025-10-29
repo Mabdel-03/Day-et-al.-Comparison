@@ -1,0 +1,46 @@
+# Data files (large GWAS summary statistics)
+data/*.txt
+data/*.gz
+*.sumstats.txt
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*.swo
+*~
+
+# Large intermediate files
+No_PCs/Output/
+No_PCs/*.txt
+!No_PCs/*.sh
+
+# Keep example/small files
+!data/README.md
+!results/**/*.png
+
+# Exclude large result tables (> 100MB GitHub limit)
+results/tables/comparison_full_results.txt
+
+# Keep only small result files
+!results/tables/comparison_summary_statistics.txt
+

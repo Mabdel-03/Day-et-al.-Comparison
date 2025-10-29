@@ -1,0 +1,23 @@
+====================================================================================================
+MTAG RESULTS COMPARISON SUMMARY
+====================================================================================================
+
+Your data: 1,206,657 SNPs
+Reference data: 7,723,212 SNPs
+Overlapping SNPs: 1,097,220
+
+CORRELATIONS:
+  Beta Pearson r: -0.5668
+  Z-score Pearson r: -0.9683
+  -log10(p) Pearson r: 0.9429
+
+SIGNIFICANT SNPs (p < 5e-8):
+  Your data: 151
+  Reference: 170
+  Both: 124
+  Replication rate: 82.12%
+
+Sign concordance (all SNPs): 8.08%
+Sign concordance (significant SNPs): 0.00%
+
+====================================================================================================
